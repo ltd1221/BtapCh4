@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Survey - Murach</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="brand">
+      <img src="images/murachlogo.png" alt="Murach Logo" width="100">
+    </header>
+
+    <h1 class="title">Survey</h1>
+    <p class="intro">If you have a moment, we'd appreciate it if you would fill out this survey.</p>
+
+    <section class="card">
+      <h2 class="section-title">Your information:</h2>
+
+      <form id="surveyForm" action="#" method="post" novalidate>
+        <label class="label">First Name
+          <input type="text" name="firstName" required>
+        </label>
+
+        <label class="label">Last Name
+          <input type="text" name="lastName" required>
+        </label>
+
+        <label class="label">Email
+          <input type="email" name="email" required>
+        </label>
+
+        <label class="label">Date of Birth
+          <input type="date" name="dob">
+        </label>
+
+        <fieldset class="fieldset">
+          <legend class="legend">How did you hear about us?</legend>
+          <label class="radio"><input type="radio" name="source" value="search" checked> Search engine</label>
+          <label class="radio"><input type="radio" name="source" value="word"> Word of mouth</label>
+          <label class="radio"><input type="radio" name="source" value="social"> Social Media</label>
+          <label class="radio"><input type="radio" name="source" value="other"> Other</label>
+        </fieldset>
+
+        <h3 class="section-title small">Would you like to receive announcements about new CDs and special offers?</h3>
+
+        <label class="checkbox"><input type="checkbox" name="offers" value="general"> YES, I'd like that.</label>
+        <label class="checkbox"><input type="checkbox" name="emailAnnouncements" value="email"> YES, please send me email announcements.</label>
+
+        <label class="label contact-method">Please contact me by:
+          <select name="contact">
+            <option value="email">Email or postal mail</option>
+            <option value="email-only">Email only</option>
+            <option value="postal">Postal mail</option>
+          </select>
+        </label>
+
+        <div class="actions">
+          <button type="submit" class="btn">Submit</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
+

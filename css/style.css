@@ -1,0 +1,142 @@
+/* css/style.css - phong cách giống hình yêu cầu */
+:root{
+    --teal:#007a73;
+    --teal-dark:#00675f;
+    --muted:#333;
+    --bg:#fff;
+    --card-bg:#ffffff;
+    --max-width:780px;
+}
+
+*{
+    box-sizing:border-box
+}
+body{
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background:#fff;
+    color:var(--muted);
+    margin:0;
+    padding:20px;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+
+.container{
+    max-width:var(--max-width);
+    margin:0 auto;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:8px;
+}
+.logo{
+    width:120px;
+    height:auto;
+    display:block;
+}
+
+/* Titles */
+.title{
+    color:var(--teal);
+    font-size:32px;
+    margin:6px 0 6px;
+}
+.intro{
+    margin:0 0 18px 0;
+    font-size:14px;
+}
+
+/* Card / form area */
+.card{
+    background:var(--card-bg);
+    padding:16px 20px;
+    border-radius:4px;
+}
+
+/* Section title */
+.section-title{
+    color:var(--teal);
+    font-size:20px;
+    margin:0 0 12px 0;
+}
+
+/* Labels and controls */
+.label{
+    display:block;
+    margin-bottom:12px;
+    font-size:15px;
+    color:#000;
+}
+.label input[type="text"],
+.label input[type="email"],
+.label input[type="date"],
+.label select{
+    display:block;
+    width:100%;
+    padding:8px 10px;
+    margin-top:6px;
+    border:1px solid #bbb;
+    border-radius:3px;
+    font-size:14px;
+}
+
+/* Fieldset radio group */
+.fieldset{
+    margin:14px 0;
+    border:0;
+    padding:0;
+}
+.legend{
+    font-weight:600;
+    margin-bottom:8px;
+    display:block;
+    color:var(--teal);
+}
+.radio{
+    display:inline-block;
+    margin-right:18px;
+    font-size:14px;
+    color:#000;
+}
+
+/* checkboxes */
+.checkbox{
+    display:block;
+    margin:10px 0;
+}
+
+/* small section heading */
+.section-title.small{
+    font-size:18px;
+    margin-top:18px;
+}
+
+/* actions */
+.actions{
+    margin-top:16px;
+}
+.btn{
+    background:var(--teal);
+    color:#fff;
+    border:0;
+    padding:9px 14px;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:15px;
+}
+.btn:hover{
+    background:var(--teal-dark)
+}
+
+/* Responsive */
+@media (max-width:480px){
+    .logo{
+        width:90px
+    }
+    .title{
+        font-size:26px
+    }
+}
